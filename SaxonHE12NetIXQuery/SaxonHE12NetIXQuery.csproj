@@ -9,7 +9,7 @@
     <ToolCommandName>SaxonHE12NetIXQuery</ToolCommandName>
     <PackageOutputPath>./nupkg</PackageOutputPath>
     <GeneratePackageOnBuild>True</GeneratePackageOnBuild>
-    <Version>12.10.1</Version>
+    <Version>12.10.2</Version>
     <Title>Saxon HE 12 .NET XQuery 3.1 command line tool with Invisible XML extensions</Title>
     <Authors>Martin Honnen</Authors>
     <Copyright>Copyright 2026 Martin Honnen</Copyright>
@@ -19,7 +19,7 @@
     </Description>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <PackageTags>xquery;xquery-3.1;xml;json;xml;invisible-xml</PackageTags>
-    <PackageReleaseNotes>This is the first release for .NET 10 using Saxon HE 12.10 and CoffeeSacks 3.3.14 and the lastest versions of IKVM.Maven.Sdk 1.11.0/IKVM 8.15.0 (using an updated JDK 8u472-b08) for .NET 10</PackageReleaseNotes>
+    <PackageReleaseNotes>This is the first release for .NET 10 using Saxon HE 12.10 and CoffeeSacks 3.4.3 and the lastest versions of IKVM.Maven.Sdk 1.12.2/IKVM 8.16.4 (using an updated JDK 8u514-b01) for .NET 10</PackageReleaseNotes>
     <PackageRequireLicenseAcceptance>True</PackageRequireLicenseAcceptance>
     <PackageLicenseExpression>MPL-2.0</PackageLicenseExpression>
     <PackageProjectUrl>https://github.com/martin-honnen/SaxonHE12NetTools/tree/master/SaxonHE12NetIXQuery</PackageProjectUrl>
@@ -27,8 +27,8 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="IKVM" Version="8.15.0" />
-    <PackageReference Include="IKVM.Maven.Sdk" Version="1.11.0">
+    <PackageReference Include="IKVM" Version="8.16.4" />
+    <PackageReference Include="IKVM.Maven.Sdk" Version="1.12.2">
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
@@ -36,6 +36,7 @@
     <MavenReference Include="org.xmlresolver:xmlresolver" Classifier="data" Version="5.3.2" />
     <MavenReference Include="jline:jline" Version="2.14.6" />-->
     <MavenReference Include="net.sf.saxon:Saxon-HE" Version="12.10" />
+    <MavenReference Include="org.nineml:coffeesacks" Version="3.4.3" />
     <!--<IkvmReference Include="C:\Users\marti\IdeaProjects\SaxonHE-12.6\out\artifacts\SaxonHE_12_6_jar\SaxonHE-12.6.jar">
       <AssemblyVersion>12.6.0</AssemblyVersion>
       <AssemblyName>Saxon-HE-12.6.0</AssemblyName>
@@ -46,9 +47,8 @@
     </IkvmReference>-->
   </ItemGroup>
 
-  <ItemGroup>
+  <!--<ItemGroup>
 	<Reference Include="coffeefilter">
-		<!--<HintPath>..\CoffeeFilterHelperLib\bin\Release\net6.0\coffeefilter.dll</HintPath>-->
 		<HintPath>..\CoffeeSacksHelperLib\bin\Release\net10.0\coffeefilter.dll</HintPath>
 	</Reference>
 	<Reference Include="coffeegrinder">
@@ -57,7 +57,7 @@
 	<Reference Include="coffeesacks">
 		<HintPath>..\CoffeeSacksHelperLib\bin\Release\net10.0\coffeesacks.dll</HintPath>
 	</Reference>
-  </ItemGroup>
+  </ItemGroup>-->
 	
   <ItemGroup>
     <None Update="CoffeeSacksInXQuery-Example1.xq">

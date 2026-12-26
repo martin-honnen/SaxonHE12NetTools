@@ -14,12 +14,14 @@ Understand that this is work in progress and kind of experimental, I don't have 
 
 Note also that Saxonica has recently published Saxon 13 which has also a free SaxonCS-HE 13 version, so this project is being updated as long as there will be further Saxon HE 12 releases, in the future you can just use SaxonCS-HE 13.
 
+Additionally, a third party has recently ported Saxon HE 12 to pure .NET (both Core and .NET framework), named DAXon, so that is another option to use XSLT 3.0 and/or XQuery 3.1 and/or XPath 3.1 with .NET without needing IKVM: https://www.nuget.org/packages/OutSmart.DAXon.
+
 Known issues: I have created the project with VS 2022 Community Edition on Windows, apps built that way could be deployed and run successfully under Linux or Mac where the dotnet .NET 10 runtime is installed; by now, the https://github.com/ikvm-revived/ikvm-maven does seem to work on a Mac, so in experiments of your own you should be able to develop and build on Windows and MacOS.
 
 ## How to use
 Install with e.g. 
 ```
-dotnet tool install --global SaxonHE12NetXslt --version 12.10.1
+dotnet tool install --global SaxonHE12NetXslt --version 12.10.2
 ```
 
 Then you can run `SaxonHE12NetXslt`, it takes the same command line argument like Saxon HE Java, so for example, to run XSLT 3.0 with the default `xsl:initial-template` you use e.g. `SaxonHE12NetXslt -it -xsl:sheet.xsl` or `SaxonHE12NetXslt -it -xsl:sheet.xsl -o:result.html`.

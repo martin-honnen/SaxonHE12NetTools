@@ -7,12 +7,12 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="IKVM" Version="8.15.0" />
-    <PackageReference Include="IKVM.Maven.Sdk" Version="1.11.0">
+    <PackageReference Include="IKVM" Version="8.16.4" />
+    <PackageReference Include="IKVM.Maven.Sdk" Version="1.12.2">
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
-    <MavenReference Include="org.nineml:coffeefilter" Version="3.3.14" />
+    <MavenReference Include="org.nineml:coffeefilter" Version="3.4.3" />
   </ItemGroup>
   
 </Project>
